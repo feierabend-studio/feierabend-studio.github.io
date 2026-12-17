@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puru Pop: Cute Ball Shooter</title>
+<meta name="description" content="Aim, shoot and pop cute mochi blocks in 90 levels of one-thumb fun. Coming soon to Google Play and CrazyGames.">
+<meta property="og:title" content="Puru Pop: Cute Ball Shooter">
+<meta property="og:description" content="Aim, shoot and pop cute mochi blocks in 90 levels of one-thumb fun. Coming soon.">
+<meta property="og:image" content="https://feierabend-studio.github.io/purupop/img/feature.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --ink: #3b2342; --pink: #ff5c9a; --soft: #fff4f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Nunito", "Segoe UI Rounded", "Segoe UI", system-ui, sans-serif; color: var(--ink);
+    background: linear-gradient(180deg, #ffe3ee 0%, #fff4f8 45%, #e9f4ff 100%); min-height: 100vh; }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 32px; }
+  .hero { display: grid; grid-template-columns: 1fr 280px; gap: 40px; align-items: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 18px rgba(59,35,66,.18); }
+  h1 { font-size: 48px; margin: 16px 0 4px; letter-spacing: -.5px; }
+  .tag { font-size: 20px; font-weight: 700; color: var(--pink); margin: 0 0 16px; }
+  .hero p { font-size: 17px; line-height: 1.55; margin: 0 0 12px; }
+  ul.feat { padding-left: 20px; line-height: 1.7; margin: 0 0 24px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .store { display: inline-flex; flex-direction: column; padding: 10px 20px; border-radius: 999px; text-decoration: none;
+    background: #fff; color: var(--ink); border: 2px solid #e8d6e4; font-weight: 700; line-height: 1.2; }
+  .store small { font-weight: 600; font-size: 12px; color: #9a83a3; }
+  .store.live { background: var(--pink); border-color: var(--pink); color: #fff; }
+  .store.live small { color: #ffe3ee; }
+  .phone { width: 280px; aspect-ratio: 2 / 3; } /* the preview video has its own phone frame */
+  .phone video { width: 100%; height: 100%; display: block; filter: drop-shadow(0 12px 24px rgba(59,35,66,.2)); }
+  h2 { font-size: 26px; margin: 56px 0 16px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
+  .shots img { width: 200px; aspect-ratio: 9 / 16; border-radius: 16px; scroll-snap-align: start; flex: none;
+    box-shadow: 0 4px 14px rgba(59,35,66,.15); background: #fff; }
+  footer { max-width: 960px; margin: 40px auto 0; padding: 24px 20px 40px; font-size: 14px; color: #7d6585;
+    border-top: 1px solid #ecd9e6; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  footer a { color: inherit; }
+  @media (max-width: 720px) {
+    main { padding-top: 32px; }
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .phone { margin: 0 auto; width: 240px; }
+    h1 { font-size: 38px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div>
+      <img class="icon" src="img/icon.png" alt="Puru Pop app icon" width="96" height="96">
+      <h1>Puru Pop</h1>
+      <p class="tag">A cute ball shooter for the ride home</p>
+      <p>Drag, aim, release. Pop a sea of kawaii mochi blocks in a single shot. Easy to learn in seconds, made for short sessions with one thumb.</p>
+      <ul class="feat">
+        <li>90 levels across 6 worlds, from Mochi Café to Star Candy Sky</li>
+        <li>A boss at the end of every world</li>
+        <li>Sugar Rush, a daily challenge and an endless mode</li>
+        <li>Hidden launcher friends, each with its own talent</li>
+        <li>Free, no ads, progress saved on your device</li>
+      </ul>
+      <div class="stores">
+        <!-- When a store is live: swap span for <a class="store live" href="...">, change "Coming soon" to "Play now" / "Get it on" -->
+        <span class="store">Google Play<small>Coming soon</small></span>
+        <span class="store">CrazyGames<small>Coming soon</small></span>
+      </div>
+    </div>
+    <div class="phone">
+      <video src="img/preview.mp4" poster="img/2_aim.webp" autoplay muted loop playsinline aria-label="Gameplay preview"></video>
+    </div>
+  </section>
+
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/2_aim.webp" alt="Drag to aim, let go to shoot" loading="lazy">
+    <img src="img/3_chain.webp" alt="Chain pops, big combos" loading="lazy">
+    <img src="img/4_fever.webp" alt="Sugar Rush: double power" loading="lazy">
+    <img src="img/5_boss.webp" alt="Beat the boss" loading="lazy">
+    <img src="img/1_map.webp" alt="Six worlds, 90 levels" loading="lazy">
+    <img src="img/6_friends.webp" alt="Unlock hidden friends" loading="lazy">
+    <img src="img/7_daily.webp" alt="Daily gifts and challenges" loading="lazy">
+    <img src="img/8_endless.webp" alt="Endless mode: pick upgrades" loading="lazy">
+  </div>
+</main>
+<footer>
+  <span>© 2026 Feierabend Studio</span>
+  <a href="privacy">Privacy Policy</a>
+  <a href="mailto:feierabendstudio.dev@gmail.com">feierabendstudio.dev@gmail.com</a>
+  <a href="../">Feierabend Studio</a>
+</footer>
+</body>
+</html>
